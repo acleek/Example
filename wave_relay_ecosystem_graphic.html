@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wave Relay® Ecosystem Partners</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f1419 0%, #1a2332 50%, #0f1419 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(45deg, #00d4ff, #0099cc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: #b0c4de;
+            margin-bottom: 20px;
+        }
+
+        .ecosystem-container {
+            position: relative;
+            width: 1400px;
+            height: 1400px;
+            margin: 0 auto;
+        }
+
+        .center-hub {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 280px;
+            height: 280px;
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-shadow: 0 0 50px rgba(0, 212, 255, 0.5);
+            z-index: 10;
+        }
+
+        .center-hub h2 {
+            font-size: 1.8rem;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .partner-card {
+            position: absolute;
+            width: 300px;
+            background: linear-gradient(135deg, #1e2a3a, #2a3b4d);
+            border: 2px solid #00d4ff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .partner-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 35px rgba(0, 212, 255, 0.3);
+            border-color: #ffffff;
+        }
+
+        .partner-card h3 {
+            color: #00d4ff;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #00d4ff;
+            padding-bottom: 5px;
+        }
+
+        .synopsis {
+            font-size: 0.9rem;
+            line-height: 1.4;
+            color: #e6f3ff;
+            margin-bottom: 15px;
+        }
+
+        .poc-section {
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px dashed #00d4ff;
+            border-radius: 8px;
+            padding: 10px;
+            min-height: 60px;
+        }
+
+        .poc-label {
+            font-size: 0.8rem;
+            color: #00d4ff;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .poc-space {
+            background: transparent;
+            border: none;
+            color: #ffffff;
+            font-size: 0.9rem;
+            width: 100%;
+            height: 40px;
+            resize: none;
+            outline: none;
+        }
+
+        .poc-space::placeholder {
+            color: #7090b0;
+            font-style: italic;
+        }
+
+        /* Connection lines */
+        .connection-line {
+            position: absolute;
+            background: linear-gradient(90deg, rgba(0, 212, 255, 0.6), rgba(0, 212, 255, 0.2));
+            height: 2px;
+            transform-origin: left center;
+            z-index: 1;
+        }
+
+        /* Positioning for each partner - arranged in concentric circles */
+        .partner-1 { top: 50px; left: 550px; }
+        .partner-2 { top: 150px; left: 850px; }
+        .partner-3 { top: 350px; left: 1050px; }
+        .partner-4 { top: 600px; left: 1100px; }
+        .partner-5 { top: 850px; left: 1000px; }
+        .partner-6 { top: 1050px; left: 750px; }
+        .partner-7 { top: 1150px; left: 450px; }
+        .partner-8 { top: 1100px; left: 150px; }
+        .partner-9 { top: 950px; left: 0px; }
+        .partner-10 { top: 700px; left: 0px; }
+        .partner-11 { top: 450px; left: 50px; }
+        .partner-12 { top: 200px; left: 150px; }
+        .partner-13 { top: 80px; left: 300px; }
+        .partner-14 { top: 120px; left: 650px; }
+        .partner-15 { top: 250px; left: 900px; }
+        .partner-16 { top: 500px; left: 950px; }
+        .partner-17 { top: 800px; left: 850px; }
+
+        @media (max-width: 1600px) {
+            .ecosystem-container {
+                transform: scale(0.8);
+            }
+        }
+
+        @media (max-width: 1200px) {
+            .ecosystem-container {
+                transform: scale(0.6);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Wave Relay® Ecosystem Partners Network</h1>
+            <p>Industry Alliance for Unified Battlefield Communications</p>
+            <p style="font-size: 1rem; color: #7090b0;">Mobile Ad Hoc Networking (MANET) • Command & Control • Interoperability</p>
+        </div>
+
+        <div class="ecosystem-container">
+            <!-- Center Hub -->
+            <div class="center-hub">
+                <h2>Persistent<br>Systems<br>Wave Relay®</h2>
+            </div>
+
+            <!-- Partner Cards -->
+            <div class="partner-card partner-1">
+                <h3>Insitu (Boeing)</h3>
+                <div class="synopsis">
+                    Leading unmanned aircraft systems provider specializing in intelligence, surveillance, and reconnaissance platforms including ScanEagle and Integrator UAVs for military and commercial applications.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-2">
+                <h3>QinetiQ North America</h3>
+                <div class="synopsis">
+                    Defense technology and research company providing mission-critical solutions including unmanned systems, cyber security, and advanced analytics for government and commercial customers.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-3">
+                <h3>Endeavor Robotics</h3>
+                <div class="synopsis">
+                    Manufacturer of tactical ground robots for explosive ordnance disposal, reconnaissance, and hazardous material handling. Known for PackBot and FirstLook robot systems.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-4">
+                <h3>MartinUAV</h3>
+                <div class="synopsis">
+                    Designs and manufactures vertical takeoff and landing (VTOL) unmanned aircraft systems for defense, homeland security, and commercial applications including the V-BAT platform.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-5">
+                <h3>Raytheon</h3>
+                <div class="synopsis">
+                    Global aerospace and defense technology company providing advanced systems for air and missile defense, precision weapons, radars, and command and control systems.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-6">
+                <h3>LGS Innovations</h3>
+                <div class="synopsis">
+                    Technology company specializing in communications, networking, and signal processing solutions for government and commercial customers with focus on tactical communications.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-7">
+                <h3>Hoverfly Technologies</h3>
+                <div class="synopsis">
+                    Developer of tethered unmanned aircraft systems providing persistent surveillance and communications relay capabilities for defense and commercial applications.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-8">
+                <h3>Lockheed Martin Procerus</h3>
+                <div class="synopsis">
+                    Develops small unmanned aircraft systems including the Indago quadcopter for military and commercial intelligence, surveillance, and reconnaissance missions.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-9">
+                <h3>General Dynamics Land Systems</h3>
+                <div class="synopsis">
+                    Leading manufacturer of combat vehicles and robotics including the Multi-Utility Tactical Transport (MUTT) and other unmanned ground vehicles for military operations.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-10">
+                <h3>Tomahawk Robotics</h3>
+                <div class="synopsis">
+                    Provides common control systems for unmanned vehicles including the Kinesis platform for unified operation of UAVs and UGVs across multiple manufacturers.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-11">
+                <h3>Robotic Research</h3>
+                <div class="synopsis">
+                    Autonomous vehicle technology provider specializing in ground vehicle automation, WarLoc positioning systems, and hybrid UAV/UGV platforms like Pegasus II.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-12">
+                <h3>Boston Dynamics</h3>
+                <div class="synopsis">
+                    World-leading mobile robotics company developing advanced robots including Spot quadruped for inspection, surveillance, and hazardous environment operations.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-13">
+                <h3>Applied Systems Engineering</h3>
+                <div class="synopsis">
+                    Engineering services company developing advanced unmanned systems including MCM (Mine Countermeasures) loitering munitions and autonomous platforms.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-14">
+                <h3>Rheinmetall Canada</h3>
+                <div class="synopsis">
+                    Defense technology company producing Mission Master autonomous unmanned ground vehicles for logistics, reconnaissance, and combat support operations.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-15">
+                <h3>Peraton Remotec</h3>
+                <div class="synopsis">
+                    Manufacturer of ANDROS robotic platforms (SPARTAN, FX, SR1) for explosive ordnance disposal, CBRNE operations, and hazardous duty applications for military and law enforcement.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-16">
+                <h3>Textron Systems</h3>
+                <div class="synopsis">
+                    Defense contractor developing unmanned systems and ground vehicles, currently competing for U.S. Army Robotic Combat Vehicle program with advanced autonomous capabilities.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+
+            <div class="partner-card partner-17">
+                <h3>PAE ISR</h3>
+                <div class="synopsis">
+                    Intelligence, surveillance, and reconnaissance services provider integrating networking solutions into unmanned aircraft systems including Resolute Eagle platforms.
+                </div>
+                <div class="poc-section">
+                    <div class="poc-label">Point of Contact:</div>
+                    <textarea class="poc-space" placeholder="Name, Title, Email, Phone"></textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add subtle animations on load
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.partner-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'scale(0.8)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'scale(1)';
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+</html>
